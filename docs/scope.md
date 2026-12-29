@@ -1,0 +1,8 @@
+# Scope
+SA denotes Santo Antônio and BM denotes Belo Monte. E4SA_NOD is the SA primary specification. F1698 compares SA on the common estimation window. F1829 uses differenced generation at BM. F1807 is the BM alternative in levels. The other eight specifications are exploratory.
+
+In models.csv, y describes the treatment of log generation. L retains the transformed level and D takes the first difference. p is the autoregressive order. Each regressor entry gives the series, treatment and maximum lag. N denotes natural flow, TC seasonally adjusted temperature in degrees Celsius and P a rain gauge. The sample size n excludes unavailable lags. k counts fitted parameters and df is the residual degrees of freedom. Controls are model specific. D23 starts in June 2023 at SA and October 2023 at BM. D24 starts in August 2024 at BM. They are step indicators motivated by drought events. They do not establish the duration of a causal effect.
+
+The scenario table lists design settings, not observed events. D01, D03 and D12 denote durations of one, three and twelve months. C00 is the reference. Temperature changes are additive in degrees Celsius. Other changes are fractions. Rainfall scenarios require eligible regressors. Do not cross every scenario with every model. All eligible W2 scenarios used 48 starting months from a common 59-month evaluation period, March 2020 through January 2025.
+
+Private checks used archived coefficients and selected historical outputs. Shared observations prevent treating specifications as independent replications. Financial associations do not quantify transmission from a physical scenario to revenue. Full reconstruction from raw observations and unrestricted public access to revised data and software remain unverified.

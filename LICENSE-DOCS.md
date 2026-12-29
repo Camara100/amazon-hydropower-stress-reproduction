@@ -18,6 +18,6 @@
 
 You may share and adapt the licensed material for any purpose, including commercially, subject to the licence. Credit the author, identify the material and its source where supplied, link to the licence, mark changes and retain notices of earlier changes. Do not imply endorsement or impose additional restrictions. No warranties are given. See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
-Suggested attribution: Cláudio da Silva Câmara (2026), Amazon hydropower stress reproduction software, documentation and study metadata, 1.2.0-rc.3, variant B, CC BY 4.0. Changes since rc.1 include external input instructions and a revised scope of licensing. Cite the actual source location when available.
+Suggested attribution: Cláudio da Silva Câmara (2026), Amazon hydropower stress reproduction software, documentation and study metadata, 1.2.0, variant B, CC BY 4.0. Changes since rc.1 include external input instructions and a revised scope of licensing. Version DOI: 10.5281/zenodo.25755328. Changes since rc.3 clarify citation and access instructions.
 
-The grant excludes Python and R code and inline documentation (MIT), provider data, third-party content, names and marks as such, externally obtained results and generated outputs. It does not assert exclusive rights in facts. The decision to keep this working copy local concerns project handling and does not narrow the terms of either licence.
+The grant excludes Python and R code and inline documentation (MIT), provider data, third-party content, names and marks as such, externally obtained results and generated outputs. It does not assert exclusive rights in facts. Access conditions for separate study inputs do not narrow either licence.

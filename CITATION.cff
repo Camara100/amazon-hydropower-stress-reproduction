@@ -1,13 +1,14 @@
 cff-version: 1.2.0
-message: "Cite this specific software version if used. This private candidate has no public release identifier."
+message: "Please cite the specific software version used in your analysis."
 type: software
 title: "Hydroclimatic stress responses of hydropower generation in the Brazilian Amazon: reproduction software for Santo Antônio and Belo Monte"
 authors:
   - family-names: "Câmara"
     given-names: "Cláudio da Silva"
     orcid: "https://orcid.org/0009-0004-9573-0774"
-version: "1.2.0-rc.3"
-abstract: "Variant B excludes the derived inputs. Private candidate for deterministic reconstruction of hydropower responses, conditional interval calculations and selected quarterly results. Selected historical methods are supplied separately for inspection. The MIT terms cover only the listed software."
+version: "1.2.0"
+doi: "10.5281/zenodo.25755328"
+abstract: "Variant B excludes the derived inputs. Software for deterministic reconstruction of hydropower responses, conditional interval calculations and selected quarterly results. Selected historical methods are supplied separately for inspection. The MIT terms cover only the listed software."
 keywords:
   - hydropower
   - Brazilian Amazon

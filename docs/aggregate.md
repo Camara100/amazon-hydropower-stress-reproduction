@@ -1,0 +1,20 @@
+# Aggregate route • scope and derivation
+
+This private candidate is specific to the archived study design. It accepts no user-supplied shocks, coefficients or observations. All five files are external, headerless and required together in a separate directory. Pass that directory with --source. The reader checks exact names and SHA-256 against the approved version before using an in-memory snapshot. Do not copy inputs into the package. No new fit or stochastic draw occurs.
+
+* slopes.csv contains model ID, lagged term and fixed coefficient. Intercepts and fixed controls cancel in the within-specification scenario contrast.
+* weights.csv contains model, window, mechanism, number of starts, horizon h and h mean shares in chronological order. For start s and month j the baseline energy is hours times baseline average generation. For each h, divide each baseline energy by the total over months 1 through h **within that start**, then average the shares across that window's starts. Never normalise after pooling starts. The shares sum to one. Calculating these shares initially requires private inputs. The external file does not contain calendar-level observations. Overlapping windows may convey information about the underlying data. Redistribution remains subject to review.
+* delta_inputs.csv contains model, covariance type, case, duration, horizon, measure, archived quadratic form and t critical value. The route recalculates the interval endpoints using the log response plus or minus the critical value times the square root of the quadratic form, then transforms back to percent.
+* mc_summary.csv contains those six keys, then valid, invalid and stable counts and two sets of three archived quantiles in probability order (0.025, 0.5, 0.975). These values are carried forward without sampling.
+* quarterly.csv contains model, term, covariance type, sample size, residual degrees of freedom, fixed estimate, standard error and t critical value. Only the four Table 4 terms are covered. Symmetric intervals use each term's own standard error, including the archived standard error of the sum.
+
+## Why the shares work here
+
+For this design the additive temperature change and the proportional shocks in logs induce the same change at each eligible start for a given specification and mechanism. Private controls checked strictly positive support in all eligible shocked flow and rainfall months. A zero outside that support does not enter the calculation. The recursion applies first differences where specified and accounts for the end of each shock. At horizon h the mean cumulative percent response therefore equals the sum of the monthly percent responses multiplied by the corresponding mean shares. This identity must be checked again for a different calendar, zero treatment, interaction, model or shock. No anchor-level trajectory can be claimed as an output of this route.
+
+## Products
+
+means.csv has six keys (model, window, mechanism, case, duration, number of starts), twelve monthly means and twelve cumulative means. It excludes the extra sixteen fields of the private points file. core.csv is the W2/M01 subset at four horizons. delta.csv and table4.csv follow outputs.md. The two included metadata tables are generated directly. illustrated adds three SVG and three PDF figures. Table 1 is deliberately separate. This route cannot verify raw acquisition, baselines, covariance estimation, omitted observations or Monte Carlo sampling. Numerical agreement with the full fixed-input workflow checks reconstruction from prepared evidence, not independent empirical confirmation.
+
+## Window coverage
+The aggregate and illustrated routes cover 3,426 model–window–mechanism–scenario–duration records (W1–W5 and W7, where eligible). W6 shares are withheld because overlapping seasonal summaries can isolate individual baseline weights. The private fixed route still covers all 4,530 records using separate inputs. The reduced aggregate set retains the complete W2/M01 subset. Removing W6 is a disclosure precaution, not a methodological exclusion. No permission to redistribute these results is implied.

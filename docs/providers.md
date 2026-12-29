@@ -4,7 +4,7 @@ Record each source product, data vintage, coverage, transformations, attribution
 - ONS supplies generation and natural flow. Check terms separately for each series. ANEEL capacity metadata are distinct.
 - ANA HidroWeb supplies rainfall. Station identifiers in model definitions identify series only.
 - ICEA/DECEA/CLIMAER temperature records and supporting levels are excluded. Reuse of specific processed inputs remains subject to the documented scope.
-- INPE fire records are outside this candidate.
+- INPE fire records are outside this package.
 - Obtain corporate filings from the issuers. Keep filing vintages separate. Consult IBGE SIDRA table 1737 for the consumer price index.
 - No third-party data, private correspondence or historical software licence is included.
 
@@ -20,4 +20,4 @@ The source references below identify the study providers. Use the product, vinta
 - AXIA Energia, Santo Antônio financial disclosures, https://ri.axia.com.br/informacoes-ao-mercado/central-de-resultados-outras-entidades/ . Norte Energia, Belo Monte financial disclosures, https://www.norteenergiasa.com.br/investidores#docs .
 - Instituto Brasileiro de Geografia e Estatística (IBGE), IPCA index, https://sidra.ibge.gov.br/tabela/1737 .
 
-Obtain permitted records directly from providers. The fixed route requires the original prepared contract and separately verified files. The aggregate route is the alternative when these are unavailable. See rights.md.
+Obtain permitted records directly from providers. The fixed route requires the original prepared contract and separately verified files. The aggregate workflow also requires five separately authorised files. It cannot substitute for unavailable inputs on its own. See rights.md.
